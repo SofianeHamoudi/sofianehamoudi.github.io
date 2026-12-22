@@ -1,0 +1,114 @@
+/* Couleurs de la page : change une valeur ici, elle change partout */
+:root {
+  --fond: #fbf3e6;        /* crème */
+  --carte: #fffaf2;       /* crème clair */
+  --titre: #a8452a;       /* terracotta */
+  --texte: #40291f;       /* brun foncé */
+  --bordure: #e8d3bb;     /* beige */
+}
+
+/* Les marges intérieures sont comptées dans la largeur des blocs */
+* {
+  box-sizing: border-box;
+}
+
+/* Réglages généraux */
+body {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 48px 20px;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 8px;
+  color: var(--titre);
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 { font-size: 52px; }
+h2 { font-size: 30px; }
+h3 { font-size: 21px; }
+
+p {
+  margin: 0 0 12px;
+}
+
+a {
+  color: var(--titre);
+}
+
+/* Haut de la page */
+header {
+  text-align: center;
+}
+
+header img {
+  width: 240px;
+  height: 240px;
+  margin-bottom: 20px;
+  border: 6px solid var(--carte);
+  border-radius: 50%;     /* rend la photo ronde */
+  box-shadow: 0 6px 20px rgba(64, 41, 31, 0.2);
+}
+
+header p {
+  font-size: 21px;
+}
+
+/* Rubriques */
+section {
+  margin-top: 44px;
+}
+
+/* Les passions : deux colonnes */
+ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  padding: 20px;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 16px;
+}
+
+li p {
+  margin: 0;
+}
+
+/* L'encart vide pour les futurs liens */
+.encart {
+  margin-top: 16px;
+  padding: 28px 20px;
+  border: 2px dashed var(--bordure);
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* Bas de la page */
+footer {
+  margin-top: 56px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* Sur téléphone : une seule colonne et des éléments plus petits */
+@media (max-width: 600px) {
+  body { padding-top: 32px; }
+  h1 { font-size: 42px; }
+  header img { width: 190px; height: 190px; }
+  ul { grid-template-columns: 1fr; }
+}
